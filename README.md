@@ -320,8 +320,8 @@ ESLint with React, React Hooks, and React Refresh plugins configured.
 
 ## 👨‍💻 Author
 
-**Aman Kumar Singh**
-- GitHub: [@as2674167](https://github.com/as2674167)
+**Nitesh Yadav**
+- GitHub: [@nrao777](https://github.com/nrao777)
 
 ---
 
